@@ -1,0 +1,22 @@
+[project]
+name = "tele-customer-churn-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ayush143", email = "ask969529@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.166.0",
+    "lightgbm>=4.7.0",
+    "pydantic>=2.14.4",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+tele-customer-churn-ml = "tele_customer_churn_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"

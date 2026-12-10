@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+xgboost
+optuna
+mlflow
+fastapi
+uvicorn
+gradio
+great-expectations
+pytest
+seaborn
+pydantic
