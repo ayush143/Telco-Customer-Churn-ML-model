@@ -12,7 +12,8 @@ dependencies = [
     "lightgbm>=4.7.0",
     "pydantic>=2.14.4",
     "seaborn>=0.13.2",
-]
+    "uvicorn>=0.30.0"
+    ]
 
 [project.scripts]
 tele-customer-churn-ml = "tele_customer_churn_ml:main"
