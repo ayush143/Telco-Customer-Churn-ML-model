@@ -9,11 +9,12 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.166.0",
+    "gradio",
     "lightgbm>=4.7.0",
     "pydantic>=2.14.4",
     "seaborn>=0.13.2",
-    "uvicorn>=0.30.0"
-    ]
+    "uvicorn"
+]
 
 [project.scripts]
 tele-customer-churn-ml = "tele_customer_churn_ml:main"
