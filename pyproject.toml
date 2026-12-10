@@ -7,13 +7,18 @@ authors = [
     { name = "ayush143", email = "ask969529@gmail.com" }
 ]
 requires-python = ">=3.13"
+
 dependencies = [
     "fastapi>=0.166.0",
     "gradio",
     "lightgbm>=4.7.0",
+    "numpy",
+    "optuna",
+    "pandas",
     "pydantic>=2.14.4",
+    "scikit-learn",
     "seaborn>=0.13.2",
-    "uvicorn"
+    "uvicorn",
 ]
 
 [project.scripts]
